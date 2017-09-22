@@ -13,4 +13,6 @@ Read ascat 12.5 km backscatter for the region of Alaska, as **ascat_YYYY_alaska.
 ## spt_quick.ascat_area_plot2()
 Resample the daily alaska backscatter into fixed grid system
 ## test_def.read_alaska()
-Read SMAP L1C into txt files
+Read SMAP L1C into txt files, **txt_xyzYYYY.mm.dd.npy**
+## spt_quick.smap_area_plot()
+Resample the daily alaska to fixed grid system.
