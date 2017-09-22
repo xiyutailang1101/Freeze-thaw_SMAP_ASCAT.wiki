@@ -7,6 +7,10 @@ Save SMAP L1C product corresponds to each station, as **SMAP_XXX_X_YYYYmmdd.h5**
 **2. Read_radar.read_tb2txt()**
 
 Read data from **processed** SMAP L1C product for a time period, and saved in _.txt_ file, as **tb_XXX_X_YYYY**, the attributes depends on _keyword attribute_name_.
+ 
+1. data_process.ascat_alaska_onset()
+
+to be continued
 
 **3. Read_radar.getascat()**
 
