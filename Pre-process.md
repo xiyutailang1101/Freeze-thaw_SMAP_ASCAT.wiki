@@ -1,18 +1,41 @@
-# Pre_process of ASCAT and SMAP data (Point)
-## Read_radar.radar_read_main()
+## Pre_process of ASCAT and SMAP data (Point)
+
+**1. Read_radar.radar_read_main()**
+
 Save SMAP L1C product corresponds to each station, as **SMAP_XXX_X_YYYYmmdd.h5**, XXX: site id, X: orbit, find this in _spt\_rs\_read.py_
-## Read_radar.read_tb2txt()
+
+**2. Read_radar.read_tb2txt()**
+
 Read data from **processed** SMAP L1C product for a time period, and saved in _.txt_ file, as **tb_XXX_X_YYYY**, the attributes depends on _keyword attribute_name_.
-## Read_radar.getascat()
+
+**3. Read_radar.getascat()**
+
 Read data from ASCAT data corresponds tp each station, as **ascat_YYYYmmdd_XXX.npy**, XXX: site id.
-## spt_quick.ascat_point_plot()
+
+**4. spt_quick.ascat_point_plot()**
+
 Read data from **processed** ASCAT data for a time period, as **ascat_sXXX_YYYY.npy**
-# Process of ASCAT and SMAP data (Alaska)
-## Read_radar.read_ascat_alaska()
+## Process of ASCAT and SMAP data (Alaska)
+
+**1. Read_radar.read_ascat_alaska()**
+
 Read ascat 12.5 km backscatter for the region of Alaska, as **ascat_YYYY_alaska.npy**
-## spt_quick.ascat_area_plot2()
-Resample the daily alaska backscatter into fixed grid system
-## test_def.read_alaska()
+
+**2. spt_quick.ascat_area_plot2()**
+
+Resample the daily Alaska backscatter into fixed grid system
+
+**3. test_def.read_alaska()**
+
 Read SMAP L1C into txt files, **txt_xyzYYYY.mm.dd.npy**
-## spt_quick.smap_area_plot()
-Resample the daily alaska to fixed grid system.
+
+**4. spt_quick.smap_area_plot()**
+
+Resample the daily Alaska to the fixed grid system, so you do something like::
+
+    *  An EASE grid 2.0 system, with 36 km, North pole projection. Given a grid system based on coordinate X and Y  
+       from the grid. X or Y is 1 by N array.
+    *  Resampled daily SMAP observation to location (X, Y) with a distance of 27 km
+    *  Assign the resampled value to where they located in EASE grid 2.0 system. The location index is _\~ease_lon.mask_
+    
+-https://github.com/xiyutailang1101/Freeze-thaw_SMAP_ASCAT/blob/master/spt_quick.py::
