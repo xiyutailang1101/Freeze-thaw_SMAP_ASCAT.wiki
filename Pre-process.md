@@ -33,9 +33,9 @@ Read SMAP L1C into txt files, **txt_xyzYYYY.mm.dd.npy**
 
 Resample the daily Alaska to the fixed grid system, so you do something like::
 
-    *  An EASE grid 2.0 system, with 36 km, North pole projection. Given a grid system based on coordinate X and Y  
+    #  An EASE grid 2.0 system, with 36 km, North pole projection. Given a grid system based on coordinate X and Y  
        from the grid. X or Y is 1 by N array.
-    *  Resampled daily SMAP observation to location (X, Y) with a distance of 27 km
-    *  Assign the resampled value to where they located in EASE grid 2.0 system. The location index is _\~ease_lon.mask_
+    #  Resampled daily SMAP observation to location (X, Y) with a distance of 27 km
+    #  Assign the resampled value to where they located in EASE grid 2.0 system. The location index is ~ease_lon.mask
     
 -https://github.com/xiyutailang1101/Freeze-thaw_SMAP_ASCAT/blob/master/spt_quick.py::
