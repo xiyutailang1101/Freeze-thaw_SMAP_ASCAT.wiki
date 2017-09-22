@@ -8,12 +8,6 @@ Save SMAP L1C product corresponds to each station, as **SMAP_XXX_X_YYYYmmdd.h5**
 
 Read data from **processed** SMAP L1C product for a time period, and saved in _.txt_ file, as **tb_XXX_X_YYYY**, the attributes depends on _keyword attribute_name_.
  
-**1. data_process.ascat_alaska_onset()**
-
-to be continued
-
-**1. new titled**
-
 **3. Read_radar.getascat()**
 
 Read data from ASCAT data corresponds tp each station, as **ascat_YYYYmmdd_XXX.npy**, XXX: site id.
@@ -30,6 +24,15 @@ Read ascat 12.5 km backscatter for the region of Alaska, as **ascat_YYYY_alaska.
 **2. spt_quick.ascat_area_plot2()**
 
 Resample the daily Alaska backscatter into fixed grid system
+Output includes:
+* resampled backscatter
+* resampled incidence angle
+* resampled and angular-normalized backscatter
+* mask of resampled backscatter
+
+    **2.2. data_process.ascat_alaska_onset()**
+
+      calculate the onset using ASCAT observations of AK, save in forms of 3-d array
 
 **3. test_def.read_alaska()**
 
