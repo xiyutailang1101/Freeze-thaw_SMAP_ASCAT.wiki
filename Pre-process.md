@@ -6,11 +6,11 @@ Save SMAP L1C product corresponds to each station, as **SMAP_XXX_X_YYYYmmdd.h5**
 
 **2. Read_radar.read_tb2txt()**
 
-Read data from **processed** SMAP L1C product for a time period, and saved in _.txt_ file, as **tb_XXX_X_YYYY**, the attributes depends on _keyword attribute_name_.
+Read data from **processed** SMAP L1C product for a period, and saved in _.txt_ file, as **tb_XXX_X_YYYY**, the attributes depends on _keyword attribute_name_.
  
 **3. Read_radar.getascat()**
 
-Read data from ASCAT data corresponds tp each station, as **ascat_YYYYmmdd_XXX.npy**, XXX: site id.
+Read data from ASCAT data corresponds tp each station, as **ascat_YYYYmmdd_XXX.npy**, XXX: site id. Current save path is "result_05_01/tp_site_ascat/"
 
 **4. spt_quick.ascat_point_plot()**
 
@@ -43,7 +43,7 @@ Read SMAP L1C into txt files, **txt_xyzYYYY.mm.dd.npy**
 Resample the daily Alaska to the fixed grid system, so you do something like::
 
     #  An EASE grid 2.0 system, with 36 km, North pole projection. Given a grid system based on coordinate X and Y  
-       from the grid. X or Y is 1 by N array.
+       From the grid. X or Y is one by N array.
     #  Resampled daily SMAP observation to location (X, Y) with a distance of 27 km
     #  Assign the resampled value to where they located in EASE grid 2.0 system. The location index is ~ease_lon.mask
     
