@@ -10,7 +10,9 @@ Read data from **processed** SMAP L1C product for a period, and saved in _.txt_ 
  
 **3. Read_radar.getascat()**
 
-Read data from ASCAT data corresponds tp each station, as **ascat_YYYYmmdd_XXX.npy**, XXX: site id. Current save path is "result_05_01/tp_site_ascat/"
+Read data from ASCAT data corresponds tp each station, as **ascat_YYYYmmdd_XXX.npy**, XXX: site id. 
+
+         Current save path is "result_05_01/tp_site_ascat/"
 
 **4. spt_quick.ascat_point_plot()**
 
