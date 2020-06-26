@@ -5,9 +5,9 @@
 >
 >**npr/xxxx**. 2*N array: 0 time in secs, 1 npr
 >
->**air_temperature**
+>**air_temperature**: /xxxx, 2*N array; /label: 'A T observed' or 'A T averaged'
 >
->**snow**
+>**snow**: /xxxx, 2*N array; /label: 'Snow Water Equivalent' or 'Snow Depth'
 >
 >**ascat_original_angle**
 
